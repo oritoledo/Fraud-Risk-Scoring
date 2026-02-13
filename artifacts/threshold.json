@@ -1,0 +1,36 @@
+{
+  "recall_target": {
+    "target_recall": 0.9,
+    "threshold": 0.04,
+    "precision": 0.619718,
+    "recall": 0.897959,
+    "f1": 0.733333,
+    "confusion_matrix": [
+      [
+        56810,
+        54
+      ],
+      [
+        10,
+        88
+      ]
+    ]
+  },
+  "best_f1": {
+    "threshold": 0.35,
+    "precision": 0.952941,
+    "recall": 0.826531,
+    "f1": 0.885246,
+    "confusion_matrix": [
+      [
+        56860,
+        4
+      ],
+      [
+        17,
+        81
+      ]
+    ]
+  },
+  "note": "No threshold met recall target; used max recall threshold"
+}

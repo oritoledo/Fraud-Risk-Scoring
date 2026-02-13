@@ -1,0 +1,6 @@
+data/creditcard.csv
+artifacts/*.pkl
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
